@@ -27,13 +27,13 @@ export function Header() {
           KAILASH
         </div>
 
-        <button
+        {/* <button
           onClick={() => setLanguage(language === "uk" ? "ru" : "uk")}
           className="lang-button"
         >
           <Globe size={18} className="globe-icon" />
           <span className="lang-text">{language === "uk" ? "RU" : "UA"}</span>
-        </button>
+        </button> */}
       </div>
     </header>
   );
